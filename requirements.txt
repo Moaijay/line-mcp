@@ -1,0 +1,5 @@
+mcp>=2.3
+uiautomation>=2.0.29
+pywin32>=306
+comtypes>=1.4
+Pillow>=10
